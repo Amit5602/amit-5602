@@ -1,0 +1,50 @@
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Adjusted for a softer shadow */
+}
+
+h1 {
+    text-align: center;
+    margin-top: 2px; /* Added missing semicolon */
+}
+
+label {
+    display: block; /* Simplified alignment for labels */
+    margin: 10px 0;
+    font-weight: bold; /* Added for better readability */
+}
+
+#password {
+    margin-top: 20px;
+    font-size: 24px;
+    text-align: center;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1); /* Adjusted for a softer shadow */
+}
+
+#generate {
+    margin-top: 20px;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Added smooth transition */
+}
+
+#generate:hover {
+    background-color: #3e8e41;
+}

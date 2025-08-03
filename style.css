@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0; /* Added to remove default margin */
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Adjusted for better visibility */
+    max-width: 400px;
+    width: 100%;
+}
+
+h1 {
+    font-size: 24px;
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px; /* Increased spacing for better layout */
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%; /* Changed to 100% for better alignment */
+    padding: 10px;
+    border-radius: 16px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+.result {
+    font-size: 18px;
+    text-align: center;
+    margin-top: 15px; /* Increased spacing for better layout */
+    color: #333; /* Added color for better visibility */
+}
+
+.calculator-btn { /* Updated to match the HTML class */
+    background-color: #2979ff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    font-weight: bold; /* Corrected spelling */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 50%;/* Added to make the button full-width */
+    text-align:left;
+}
+
+.calculator-btn:hover {
+    background-color: #448aff;
+}
